@@ -1,6 +1,6 @@
 # Danya.OcrWorker
 
-Small .NET 8 console app, triggered once per scheduled slot (daily) by
+Small .NET 10 console app, triggered once per scheduled slot (daily) by
 **Windows Task Scheduler**. It does not know about invoices, PDFs, or
 Oracle — its only job is to wake up `Danya.Server.Shield`'s nightly jobs
 and log what came back:
